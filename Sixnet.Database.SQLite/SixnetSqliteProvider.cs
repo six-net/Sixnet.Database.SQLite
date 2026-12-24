@@ -94,7 +94,7 @@ namespace Sixnet.Database.SQLite
             try
             {
                 var dataTable = databaseBulkInsertCommand.DataTable;
-                SixnetDirectThrower.ThrowArgNullIf(dataTable == null, nameof(SixnetBulkInsertDatabaseCommand.DataTable));
+                SixnetThrower.ThrowArgNullIf(dataTable == null, nameof(SixnetBulkInsertDatabaseCommand.DataTable));
                 var sqliteResolver = new SixnetSqliteDataCommandResolver();
                 var conn = databaseBulkInsertCommand.Connection.DbConnection as SqliteConnection;
                 var bulkInsertOptions = databaseBulkInsertCommand.BulkInsertionOptions;
@@ -138,7 +138,7 @@ namespace Sixnet.Database.SQLite
             try
             {
                 var dataTable = databaseBulkInsertCommand.DataTable;
-                SixnetDirectThrower.ThrowArgNullIf(dataTable == null, nameof(SixnetBulkInsertDatabaseCommand.DataTable));
+                SixnetThrower.ThrowArgNullIf(dataTable == null, nameof(SixnetBulkInsertDatabaseCommand.DataTable));
                 var sqliteResolver = new SixnetSqliteDataCommandResolver();
                 var conn = databaseBulkInsertCommand.Connection.DbConnection as SqliteConnection;
                 var bulkInsertOptions = databaseBulkInsertCommand.BulkInsertionOptions;

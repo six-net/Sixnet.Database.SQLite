@@ -187,7 +187,7 @@ namespace Sixnet.Database.SQLite
             {
                 return $"REPLACE({formatedFieldName},'{tupeTwoParameter.Item1}', '{tupeTwoParameter.Item2}')";
             }
-            SixnetDirectThrower.ThrowAppException(true, $"Error field formatter: {formatedFieldName}");
+            SixnetThrower.ThrowSixnetExceptionIf(true, $"Error field formatter: {formatedFieldName}");
             return string.Empty;
         }
 
@@ -199,7 +199,7 @@ namespace Sixnet.Database.SQLite
                 var padStr = new string(tupeParameter.Item2, count);
                 return $"SUBSTR('{padStr}' || {formatedFieldName}, -{count})";
             }
-            SixnetDirectThrower.ThrowAppException(true, $"Error field formatter: {formatedFieldName}");
+            SixnetThrower.ThrowSixnetExceptionIf(true, $"Error field formatter: {formatedFieldName}");
             return string.Empty;
         }
 
@@ -211,7 +211,7 @@ namespace Sixnet.Database.SQLite
                 var padStr = new string(tupeParameter.Item2, count);
                 return $"SUBSTR({formatedFieldName} || '{padStr}', 1 , {count})";
             }
-            SixnetDirectThrower.ThrowAppException(true, $"Error field formatter: {formatedFieldName}");
+            SixnetThrower.ThrowSixnetExceptionIf(true, $"Error field formatter: {formatedFieldName}");
             return string.Empty;
         }
 

@@ -1,6 +1,6 @@
 # Sixnet.Database.SQLite
 
-Provides access to SQLite databases based on the Sixnet development framework
+Provides access to SQLite databases based on the Sixnet development framework.[Docs](https://six-net.github.io/Sixnet.Docs)
 
 # Reporting issues and bugs
 
